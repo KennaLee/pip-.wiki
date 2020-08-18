@@ -6,7 +6,9 @@ Welcome to the pip- wiki!
 * 阿里源地址为https://mirrors.aliyun.com/pypi/simple
 
 # 长久使用：
-windows下，直接在user目录中创建一个pip目录，如：C:\Users\xx\pip，新建文件pip.ini，内容如下
 
- [global]
- index-url = https://pypi.tuna.tsinghua.edu.cn/simple
+升级 pip 到最新的版本 (>=10.0.0) 后进行配置：
+* #升级pip
+* pip install pip -U
+* #配置
+* pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple
